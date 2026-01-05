@@ -1,0 +1,165 @@
+🐋 POLYMARKET DEFINITIVE LIVE WHALE DETECTOR - LOG
+================================================================================
+
+Mercado: January 31
+Slug: will-the-us-invade-venezuela-by-january-31-2026
+Pregunta: Will the U.S. invade Venezuela by January 31, 2026?
+Umbral: $1,000.00 USD
+Total de ballenas detectadas: 8
+Última actualización: 2026-01-04 21:10:34
+
+================================================================================
+
+BALLENAS DETECTADAS:
+
+
+================================================================================
+🐋🐋🐋 MEGA BALLENA DETECTADA 🐋🐋🐋
+================================================================================
+💰 Valor: $28,828.84 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0648 (6.48%)
+🕐 Hora: 2026-01-04 20:30:09
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: LiquidatedDegen
+   Wallet: 0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+   Perfil: https://polymarket.com/profile/0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+   TX Hash: 0x3c43d8fb5ded83b476...4e20ddcc01
+   TX URL: https://polygonscan.com/tx/0x3c43d8fb5ded83b476bf9bd8ecccd29f3fc1adc1bf075e96f9757d4e20ddcc01
+================================================================================
+
+
+================================================================================
+🐋🐋 BALLENA GRANDE DETECTADA 🐋🐋
+================================================================================
+💰 Valor: $6,557.12 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0718 (7.18%)
+🕐 Hora: 2026-01-04 20:24:07
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: slowtoooo
+   Wallet: 0xf0f3b67779529985254d581515a96f7a76fc5252
+   Perfil: https://polymarket.com/profile/0xf0f3b67779529985254d581515a96f7a76fc5252
+   TX Hash: 0x39877f79e8c9360220...bf39e4603e
+   TX URL: https://polygonscan.com/tx/0x39877f79e8c93602207008ec4c4a3e0315b5ffa7dfa64bdbf2ff39bf39e4603e
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,240.38 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: COMPRA
+💵 Precio: 0.0806 (8.06%)
+🕐 Hora: 2026-01-04 20:10:57
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: moanori
+   Wallet: 0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   Perfil: https://polymarket.com/profile/0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   TX Hash: 0xdd1241e89e12d18d3f...1e00a47aed
+   TX URL: https://polygonscan.com/tx/0xdd1241e89e12d18d3f097736a677ecb8db9a428a24f5d34cf0f9e71e00a47aed
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,215.51 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0773 (7.73%)
+🕐 Hora: 2026-01-04 20:09:23
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: heriumt
+   Wallet: 0xcb8fbe47a3f41f140873d919368c30662848d7e3
+   Perfil: https://polymarket.com/profile/0xcb8fbe47a3f41f140873d919368c30662848d7e3
+   TX Hash: 0x7eca8b37e4d1c68904...e7c032073e
+   TX URL: https://polygonscan.com/tx/0x7eca8b37e4d1c689041813b58db260b6929a6c606948f0f919eba2e7c032073e
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,240.37 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0659 (6.59%)
+🕐 Hora: 2026-01-04 20:36:23
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: moanori
+   Wallet: 0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   Perfil: https://polymarket.com/profile/0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   TX Hash: 0x05f662e3e968ec542e...bb13cad9a5
+   TX URL: https://polygonscan.com/tx/0x05f662e3e968ec542e127c020bc3bef98bd1e116e5828fe58e707dbb13cad9a5
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,084.06 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0658 (6.58%)
+🕐 Hora: 2026-01-04 20:41:29
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: Herotruck
+   Wallet: 0xf5acb92de618eac7aa4168f73fe2a414556e557c
+   Perfil: https://polymarket.com/profile/0xf5acb92de618eac7aa4168f73fe2a414556e557c
+   TX Hash: 0x7fc25a3d4da522ce9c...5c4fc84dd4
+   TX URL: https://polygonscan.com/tx/0x7fc25a3d4da522ce9ce652ccee0b8eb0396c71de98f45336e0f4485c4fc84dd4
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,381.20 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: COMPRA
+💵 Precio: 0.0724 (7.24%)
+🕐 Hora: 2026-01-04 20:40:37
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: Dalezy
+   Wallet: 0xb2eb879f71be4fb89005b866b87d977c9b3f83b2
+   Perfil: https://polymarket.com/profile/0xb2eb879f71be4fb89005b866b87d977c9b3f83b2
+   TX Hash: 0xf0e03ad523741ce01d...c5443db9d9
+   TX URL: https://polygonscan.com/tx/0xf0e03ad523741ce01dd0f8acb95ce51ffefc76ee6e94944b858c8dc5443db9d9
+================================================================================
+
+
+================================================================================
+🐋 BALLENA DETECTADA 🐋
+================================================================================
+💰 Valor: $3,541.18 USD
+📊 Mercado: January 31
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0650 (6.50%)
+🕐 Hora: 2026-01-04 20:46:11
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: lisalalala
+   Wallet: 0x005912d5c43872bdcea64087912185817cea4257
+   Perfil: https://polymarket.com/profile/0x005912d5c43872bdcea64087912185817cea4257
+   TX Hash: 0x1d00c22a67a7c4949a...1e1885700b
+   TX URL: https://polygonscan.com/tx/0x1d00c22a67a7c4949a73c5cbeac552a61ce028f2f71a5a39cba26e1e1885700b
+================================================================================

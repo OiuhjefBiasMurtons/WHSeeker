@@ -1,0 +1,148 @@
+
+🐋 POLYMARKET TRADES ANALYZER
+================================================================================
+
+📊 Mercado: nfl-bal-pit-2026-01-04
+✅ Pregunta: Ravens vs. Steelers
+   Condition ID: 0x6fe48420bd2c25a2594d158487b08fbc12edd080ff8c3823566bc49fdc2e5b5c
+   Total de trades obtenidos: 100
+   Fecha de análisis: 2026-01-04 19:58:16
+
+================================================================================
+🐋 TOP 20 TRADES MÁS GRANDES
+================================================================================
+
+🐋 # 1 | $   94,726.06 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:53:03
+       ID: N/A
+
+🐋 # 2 | $   27,250.61 USD
+       Lado: BUY  | Precio: 0.6700 (67.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:55:37
+       ID: N/A
+
+🐋 # 3 | $   19,233.80 USD
+       Lado: BUY  | Precio: 0.6700 (67.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:55:55
+       ID: N/A
+
+🐋 # 4 | $   14,999.96 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:54:13
+       ID: N/A
+
+🐋 # 5 | $   14,992.55 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:51:05
+       ID: N/A
+
+🐋 # 6 | $   10,032.91 USD
+       Lado: BUY  | Precio: 0.3281 (32.81%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:53:45
+       ID: N/A
+
+🦈 # 7 | $    8,841.45 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:48:51
+       ID: N/A
+
+🦈 # 8 | $    7,352.94 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:48:57
+       ID: N/A
+
+🦈 # 9 | $    6,000.00 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:49:01
+       ID: N/A
+
+🦈 #10 | $    5,000.00 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:56:31
+       ID: N/A
+
+🦈 #11 | $    5,000.00 USD
+       Lado: BUY  | Precio: 0.6700 (67.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:54:37
+       ID: N/A
+
+🦈 #12 | $    5,000.00 USD
+       Lado: BUY  | Precio: 0.6700 (67.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:54:31
+       ID: N/A
+
+🐟 #13 | $    4,989.85 USD
+       Lado: SELL | Precio: 0.3200 (32.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:53:41
+       ID: N/A
+
+🐟 #14 | $    4,200.00 USD
+       Lado: BUY  | Precio: 0.3300 (33.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:56:51
+       ID: N/A
+
+🐟 #15 | $    3,410.00 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:51:11
+       ID: N/A
+
+🐟 #16 | $    3,212.00 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:53:27
+       ID: N/A
+
+🐟 #17 | $    2,855.88 USD
+       Lado: BUY  | Precio: 0.3400 (34.00%)
+       Outcome: Steelers
+       Fecha: 2026-01-04 19:55:23
+       ID: N/A
+
+🐟 #18 | $    2,280.00 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:52:01
+       ID: N/A
+
+🐟 #19 | $    2,252.83 USD
+       Lado: BUY  | Precio: 0.6700 (67.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:55:03
+       ID: N/A
+
+🐟 #20 | $    2,227.00 USD
+       Lado: BUY  | Precio: 0.6800 (68.00%)
+       Outcome: Ravens
+       Fecha: 2026-01-04 19:51:15
+       ID: N/A
+
+
+================================================================================
+📊 ESTADÍSTICAS
+================================================================================
+
+Total de trades analizados: 100
+Volumen total: $267,233.95
+Promedio por trade: $2,672.34
+Trade más grande: $94,726.06
+Trade más pequeño: $2.36
+
+Distribución:
+  COMPRAS (BUY):    90 (90.0%)
+  VENTAS (SELL):    10 (10.0%)

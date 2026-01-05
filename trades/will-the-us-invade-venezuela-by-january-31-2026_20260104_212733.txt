@@ -1,0 +1,210 @@
+
+🐋 POLYMARKET DEFINITIVE TRADE ANALYZER
+================================================================================
+
+📊 Evento: Will the U.S. invade Venezuela by...?
+📊 Submercado: January 31
+   Slug: will-the-us-invade-venezuela-by-january-31-2026
+✅ Pregunta: Will the U.S. invade Venezuela by January 31, 2026?
+   Condition ID: 0x7f3c6b9029a1a4a932509c147a2cc0762e1116b7a4568cde472908b29dd4889d
+   Total de trades obtenidos: 5000
+   Fecha de análisis: 2026-01-04 21:27:33
+
+================================================================================
+🐋 TOP 20 TRADES MÁS GRANDES
+================================================================================
+
+🐋 # 1 | $  120,883.86 USD
+       Lado: SELL | Precio: 0.1062 (10.62%)
+       Outcome: Yes
+       Fecha: 2026-01-04 11:07:27
+       Usuario: MaduroHedges
+       Wallet: 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d
+       Perfil: https://polymarket.com/profile/0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d
+       TX: 0xfe1dc99b303485386f...ff050d8149
+
+🐋 # 2 | $  115,590.99 USD
+       Lado: BUY  | Precio: 0.8796 (87.96%)
+       Outcome: No
+       Fecha: 2026-01-04 11:05:47
+       Usuario: ImJustKen
+       Wallet: 0x9d84ce0306f8551e02efef1680475fc0f1dc1344
+       Perfil: https://polymarket.com/profile/0x9d84ce0306f8551e02efef1680475fc0f1dc1344
+       TX: 0x2f561de6e1a78cbf33...3f098161eb
+
+🐋 # 3 | $   62,221.11 USD
+       Lado: BUY  | Precio: 0.1303 (13.03%)
+       Outcome: Yes
+       Fecha: 2026-01-04 07:06:35
+       Usuario: MaduroHedges
+       Wallet: 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d
+       Perfil: https://polymarket.com/profile/0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d
+       TX: 0x7251bf389354e3aacb...85ae46f707
+
+🐋 # 4 | $   29,846.28 USD
+       Lado: SELL | Precio: 0.0935 (9.35%)
+       Outcome: Yes
+       Fecha: 2026-01-04 11:27:29
+       Usuario: Anónimo
+       Wallet: 0xa7f20287987919245a91e4a8ddb46d275b5e7027
+       Perfil: https://polymarket.com/profile/0xa7f20287987919245a91e4a8ddb46d275b5e7027
+       TX: 0x713f1f28f731fbf21b...239ef9496e
+
+🐋 # 5 | $   28,828.84 USD
+       Lado: SELL | Precio: 0.0648 (6.48%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:30:09
+       Usuario: LiquidatedDegen
+       Wallet: 0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+       Perfil: https://polymarket.com/profile/0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+       TX: 0x3c43d8fb5ded83b476...4e20ddcc01
+
+🐋 # 6 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 # 7 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 # 8 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 # 9 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 #10 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 #11 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 #12 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 #13 | $   27,966.77 USD
+       Lado: BUY  | Precio: 0.8364 (83.64%)
+       Outcome: No
+       Fecha: 2026-01-03 23:15:03
+       Usuario: MisTKy
+       Wallet: 0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       Perfil: https://polymarket.com/profile/0x088ffbbc6f2c0b3839d2832e75f37e1bcecbc9e7
+       TX: 0xfa4783cb722e9ef6dd...2621a4ab9b
+
+🐋 #14 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #15 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #16 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #17 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #18 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #19 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+🐋 #20 | $   26,549.86 USD
+       Lado: BUY  | Precio: 0.8488 (84.88%)
+       Outcome: No
+       Fecha: 2026-01-04 00:18:41
+       Usuario: aisux
+       Wallet: 0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       Perfil: https://polymarket.com/profile/0x70edf2aaefa5ce69132a819d68bc5834c81c10b4
+       TX: 0x2799758b4c129a789d...1240b9779a
+
+
+================================================================================
+📊 ESTADÍSTICAS
+================================================================================
+
+Total de trades analizados: 5000
+Volumen total: $2,710,431.07
+Promedio por trade: $542.09
+Trade más grande: $120,883.86
+Trade más pequeño: $0.05
+
+Distribución:
+  COMPRAS (BUY):  2911 (58.2%)
+  VENTAS (SELL):  2089 (41.8%)

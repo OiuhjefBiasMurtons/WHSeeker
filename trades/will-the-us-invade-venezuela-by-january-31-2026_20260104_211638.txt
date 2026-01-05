@@ -1,0 +1,210 @@
+
+🐋 POLYMARKET DEFINITIVE TRADE ANALYZER
+================================================================================
+
+📊 Evento: Will the U.S. invade Venezuela by...?
+📊 Submercado: January 31
+   Slug: will-the-us-invade-venezuela-by-january-31-2026
+✅ Pregunta: Will the U.S. invade Venezuela by January 31, 2026?
+   Condition ID: 0x7f3c6b9029a1a4a932509c147a2cc0762e1116b7a4568cde472908b29dd4889d
+   Total de trades obtenidos: 100
+   Fecha de análisis: 2026-01-04 21:16:38
+
+================================================================================
+🐋 TOP 20 TRADES MÁS GRANDES
+================================================================================
+
+🐋 # 1 | $   28,828.84 USD
+       Lado: SELL | Precio: 0.0648 (6.48%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:30:09
+       Usuario: LiquidatedDegen
+       Wallet: 0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+       Perfil: https://polymarket.com/profile/0xc7e53ac4a7c76d6df8b794de2e7d0794265d2d3a
+       TX: 0x3c43d8fb5ded83b476...4e20ddcc01
+
+🦈 # 2 | $    6,557.12 USD
+       Lado: SELL | Precio: 0.0718 (7.18%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:24:07
+       Usuario: slowtoooo
+       Wallet: 0xf0f3b67779529985254d581515a96f7a76fc5252
+       Perfil: https://polymarket.com/profile/0xf0f3b67779529985254d581515a96f7a76fc5252
+       TX: 0x39877f79e8c9360220...bf39e4603e
+
+🐟 # 3 | $    3,770.00 USD
+       Lado: SELL | Precio: 0.9162 (91.62%)
+       Outcome: No
+       Fecha: 2026-01-04 19:17:01
+       Usuario: cherry299
+       Wallet: 0x1648da088afbb745808333b4528096f0ba2a3ab3
+       Perfil: https://polymarket.com/profile/0x1648da088afbb745808333b4528096f0ba2a3ab3
+       TX: 0x42ddd852d6b7b90aeb...1a5ded30f0
+
+🐟 # 4 | $    3,541.18 USD
+       Lado: SELL | Precio: 0.0650 (6.50%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:46:11
+       Usuario: lisalalala
+       Wallet: 0x005912d5c43872bdcea64087912185817cea4257
+       Perfil: https://polymarket.com/profile/0x005912d5c43872bdcea64087912185817cea4257
+       TX: 0x1d00c22a67a7c4949a...1e1885700b
+
+🐟 # 5 | $    1,381.20 USD
+       Lado: BUY  | Precio: 0.0724 (7.24%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:40:37
+       Usuario: Dalezy
+       Wallet: 0xb2eb879f71be4fb89005b866b87d977c9b3f83b2
+       Perfil: https://polymarket.com/profile/0xb2eb879f71be4fb89005b866b87d977c9b3f83b2
+       TX: 0xf0e03ad523741ce01d...c5443db9d9
+
+🐟 # 6 | $    1,240.38 USD
+       Lado: BUY  | Precio: 0.0806 (8.06%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:10:57
+       Usuario: moanori
+       Wallet: 0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+       Perfil: https://polymarket.com/profile/0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+       TX: 0xdd1241e89e12d18d3f...1e00a47aed
+
+🐟 # 7 | $    1,240.37 USD
+       Lado: SELL | Precio: 0.0659 (6.59%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:36:23
+       Usuario: moanori
+       Wallet: 0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+       Perfil: https://polymarket.com/profile/0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+       TX: 0x05f662e3e968ec542e...bb13cad9a5
+
+🐟 # 8 | $    1,215.51 USD
+       Lado: SELL | Precio: 0.0773 (7.73%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:09:23
+       Usuario: heriumt
+       Wallet: 0xcb8fbe47a3f41f140873d919368c30662848d7e3
+       Perfil: https://polymarket.com/profile/0xcb8fbe47a3f41f140873d919368c30662848d7e3
+       TX: 0x7eca8b37e4d1c68904...e7c032073e
+
+🐟 # 9 | $    1,084.06 USD
+       Lado: SELL | Precio: 0.0658 (6.58%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:41:29
+       Usuario: Herotruck
+       Wallet: 0xf5acb92de618eac7aa4168f73fe2a414556e557c
+       Perfil: https://polymarket.com/profile/0xf5acb92de618eac7aa4168f73fe2a414556e557c
+       TX: 0x7fc25a3d4da522ce9c...5c4fc84dd4
+
+🐟 #10 | $    1,000.00 USD
+       Lado: SELL | Precio: 0.9170 (91.70%)
+       Outcome: No
+       Fecha: 2026-01-04 19:03:15
+       Usuario: enri.hl
+       Wallet: 0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+       Perfil: https://polymarket.com/profile/0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+       TX: 0xb2311c02b62e3859f8...c7dfe8c817
+
+🐠 #11 | $      986.03 USD
+       Lado: BUY  | Precio: 0.9190 (91.90%)
+       Outcome: No
+       Fecha: 2026-01-04 19:21:51
+       Usuario: fffffz
+       Wallet: 0x17ce7c9a7f768bfa98946caf7d64c9e051f5beec
+       Perfil: https://polymarket.com/profile/0x17ce7c9a7f768bfa98946caf7d64c9e051f5beec
+       TX: 0xec709768aff84a3ade...62b6b77db4
+
+🐠 #12 | $      955.00 USD
+       Lado: SELL | Precio: 0.9170 (91.70%)
+       Outcome: No
+       Fecha: 2026-01-04 19:10:57
+       Usuario: enri.hl
+       Wallet: 0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+       Perfil: https://polymarket.com/profile/0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+       TX: 0x742bf447de13397886...2ea5248dde
+
+🐠 #13 | $      942.04 USD
+       Lado: BUY  | Precio: 0.9180 (91.80%)
+       Outcome: No
+       Fecha: 2026-01-04 18:51:57
+       Usuario: StrideR
+       Wallet: 0xacc8e9dcabf9d65a5c78e3bec6941ed53a2b7d08
+       Perfil: https://polymarket.com/profile/0xacc8e9dcabf9d65a5c78e3bec6941ed53a2b7d08
+       TX: 0xf605e145bb4136caf1...e6ec3c2fc3
+
+🐠 #14 | $      811.68 USD
+       Lado: SELL | Precio: 0.0660 (6.60%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:54:53
+       Usuario: 0x51dd319addd9f3854e825bd909fde2483bf9e9c3
+       Wallet: 0x30cbe20262117456cc44a94d7fab7290b77fd54a
+       Perfil: https://polymarket.com/profile/0x30cbe20262117456cc44a94d7fab7290b77fd54a
+       TX: 0xb20114f60c2ae8e21a...cdca07ee62
+
+🐠 #15 | $      515.60 USD
+       Lado: BUY  | Precio: 0.9170 (91.70%)
+       Outcome: No
+       Fecha: 2026-01-04 19:21:49
+       Usuario: fffffz
+       Wallet: 0x17ce7c9a7f768bfa98946caf7d64c9e051f5beec
+       Perfil: https://polymarket.com/profile/0x17ce7c9a7f768bfa98946caf7d64c9e051f5beec
+       TX: 0x9e745934141f935611...fa5deb6593
+
+🐠 #16 | $      325.73 USD
+       Lado: BUY  | Precio: 0.9210 (92.10%)
+       Outcome: No
+       Fecha: 2026-01-04 19:48:01
+       Usuario: l33cher
+       Wallet: 0x64a65eb221c2e431d6698315daef8b77de58cb72
+       Perfil: https://polymarket.com/profile/0x64a65eb221c2e431d6698315daef8b77de58cb72
+       TX: 0xa1f1e1d0987e42c41e...b0ee164aad
+
+🐠 #17 | $      298.51 USD
+       Lado: BUY  | Precio: 0.0670 (6.70%)
+       Outcome: Yes
+       Fecha: 2026-01-04 21:14:21
+       Usuario: 0x2E869AdC00706c3922E90fE568bD5b09C76e6Bc9-1759279552068
+       Wallet: 0x2e869adc00706c3922e90fe568bd5b09c76e6bc9
+       Perfil: https://polymarket.com/profile/0x2e869adc00706c3922e90fe568bd5b09c76e6bc9
+       TX: 0x89c40e0f0011628e69...3c43e26fd1
+
+🐠 #18 | $      282.11 USD
+       Lado: BUY  | Precio: 0.0709 (7.09%)
+       Outcome: Yes
+       Fecha: 2026-01-04 20:36:45
+       Usuario: Trader2026
+       Wallet: 0x6565aae65489b31a332732a21d0d7c3c7fc54255
+       Perfil: https://polymarket.com/profile/0x6565aae65489b31a332732a21d0d7c3c7fc54255
+       TX: 0x9acaa0822eadb2311d...295bf45a1f
+
+🐠 #19 | $      248.04 USD
+       Lado: BUY  | Precio: 0.0806 (8.06%)
+       Outcome: Yes
+       Fecha: 2026-01-04 19:57:47
+       Usuario: Arranswaz
+       Wallet: 0x8925207cb6de73a093bf0209f0ec2cbce346e428
+       Perfil: https://polymarket.com/profile/0x8925207cb6de73a093bf0209f0ec2cbce346e428
+       TX: 0x798f6f6700bfe6eaf6...370d47d9ac
+
+🐠 #20 | $      240.96 USD
+       Lado: BUY  | Precio: 0.0830 (8.30%)
+       Outcome: Yes
+       Fecha: 2026-01-04 19:01:21
+       Usuario: Anónimo
+       Wallet: 0x0db01b893d042552d6e6d147ef3ff41940697aaf
+       Perfil: https://polymarket.com/profile/0x0db01b893d042552d6e6d147ef3ff41940697aaf
+       TX: 0xa265872b0140a0a1cf...bf6490a7ba
+
+
+================================================================================
+📊 ESTADÍSTICAS
+================================================================================
+
+Total de trades analizados: 100
+Volumen total: $59,046.07
+Promedio por trade: $590.46
+Trade más grande: $28,828.84
+Trade más pequeño: $0.37
+
+Distribución:
+  COMPRAS (BUY):    61 (61.0%)
+  VENTAS (SELL):    39 (39.0%)

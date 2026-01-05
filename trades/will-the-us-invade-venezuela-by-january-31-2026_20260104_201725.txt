@@ -1,0 +1,46 @@
+
+🐋 POLYMARKET TRADES ANALYZER
+================================================================================
+
+📊 Mercado: will-the-us-invade-venezuela-by-january-31-2026
+✅ Pregunta: Will the U.S. invade Venezuela by January 31, 2026?
+   Condition ID: 0x7f3c6b9029a1a4a932509c147a2cc0762e1116b7a4568cde472908b29dd4889d
+   Total de trades obtenidos: 3
+   Fecha de análisis: 2026-01-04 20:17:25
+
+================================================================================
+🐋 TOP 2 TRADES MÁS GRANDES
+================================================================================
+
+🐠 # 1 | $        5.42 USD
+       Lado: BUY  | Precio: 0.9220 (92.20%)
+       Outcome: No
+       Fecha: 2026-01-04 20:14:31
+       Usuario: iruri
+       Wallet: 0x92d9f602f91a628be54fd459efbd80a42c69f90b
+       Perfil: https://polymarket.com/profile/0x92d9f602f91a628be54fd459efbd80a42c69f90b
+       TX: 0x66615b430d2303a577...4b00b5fad3
+
+🐠 # 2 | $        5.41 USD
+       Lado: BUY  | Precio: 0.9240 (92.40%)
+       Outcome: No
+       Fecha: 2026-01-04 20:12:45
+       Usuario: velvert
+       Wallet: 0xecfd8836f59c07082830d4e92087bdb36a2079f0
+       Perfil: https://polymarket.com/profile/0xecfd8836f59c07082830d4e92087bdb36a2079f0
+       TX: 0xb3e950432c6e2a4e74...cfccffdf66
+
+
+================================================================================
+📊 ESTADÍSTICAS
+================================================================================
+
+Total de trades analizados: 3
+Volumen total: $11.92
+Promedio por trade: $3.97
+Trade más grande: $5.42
+Trade más pequeño: $1.08
+
+Distribución:
+  COMPRAS (BUY):     3 (100.0%)
+  VENTAS (SELL):     0 (0.0%)

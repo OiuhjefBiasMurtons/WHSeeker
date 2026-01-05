@@ -1,0 +1,88 @@
+🐋 POLYMARKET LIVE WHALE DETECTOR - LOG
+================================================================================
+
+Mercado: will-the-us-invade-venezuela-by-january-31-2026
+Pregunta: Will the U.S. invade Venezuela by January 31, 2026?
+Umbral: $1,000.00 USD
+Total de ballenas detectadas: 4
+Última actualización: 2026-01-04 20:17:47
+
+================================================================================
+
+BALLENAS DETECTADAS:
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,240.38 USD
+📊 Mercado: Will the U.S. invade Venezuela by January 31, 2026?...
+🎯 Outcome: Yes
+📈 Lado: COMPRA
+💵 Precio: 0.0806 (8.06%)
+🕐 Hora: 2026-01-04 20:10:57
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: moanori
+   Wallet: 0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   Perfil: https://polymarket.com/profile/0x6b3ec098e5952d03840e3fb845f6f539a8bf8ee6
+   TX Hash: 0xdd1241e89e12d18d3f...1e00a47aed
+   TX URL: https://polygonscan.com/tx/0xdd1241e89e12d18d3f097736a677ecb8db9a428a24f5d34cf0f9e71e00a47aed
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,215.51 USD
+📊 Mercado: Will the U.S. invade Venezuela by January 31, 2026?...
+🎯 Outcome: Yes
+📈 Lado: VENTA
+💵 Precio: 0.0773 (7.73%)
+🕐 Hora: 2026-01-04 20:09:23
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: heriumt
+   Wallet: 0xcb8fbe47a3f41f140873d919368c30662848d7e3
+   Perfil: https://polymarket.com/profile/0xcb8fbe47a3f41f140873d919368c30662848d7e3
+   TX Hash: 0x7eca8b37e4d1c68904...e7c032073e
+   TX URL: https://polygonscan.com/tx/0x7eca8b37e4d1c689041813b58db260b6929a6c606948f0f919eba2e7c032073e
+================================================================================
+
+
+================================================================================
+🐋 BALLENA DETECTADA 🐋
+================================================================================
+💰 Valor: $3,770.00 USD
+📊 Mercado: Will the U.S. invade Venezuela by January 31, 2026?...
+🎯 Outcome: No
+📈 Lado: VENTA
+💵 Precio: 0.9162 (91.62%)
+🕐 Hora: 2026-01-04 19:17:01
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: cherry299
+   Wallet: 0x1648da088afbb745808333b4528096f0ba2a3ab3
+   Perfil: https://polymarket.com/profile/0x1648da088afbb745808333b4528096f0ba2a3ab3
+   TX Hash: 0x42ddd852d6b7b90aeb...1a5ded30f0
+   TX URL: https://polygonscan.com/tx/0x42ddd852d6b7b90aebc8aa1682e9b599111545e79e4012237736fc1a5ded30f0
+================================================================================
+
+
+================================================================================
+🦈 TIBURÓN DETECTADA 🦈
+================================================================================
+💰 Valor: $1,000.00 USD
+📊 Mercado: Will the U.S. invade Venezuela by January 31, 2026?...
+🎯 Outcome: No
+📈 Lado: VENTA
+💵 Precio: 0.9170 (91.70%)
+🕐 Hora: 2026-01-04 19:03:15
+
+👤 INFORMACIÓN DEL USUARIO:
+   Nombre: enri.hl
+   Wallet: 0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+   Perfil: https://polymarket.com/profile/0xa91edabae0eae478c830a6d5dfd3acc0571709e0
+   TX Hash: 0xb2311c02b62e3859f8...c7dfe8c817
+   TX URL: https://polygonscan.com/tx/0xb2311c02b62e3859f818732cda912ec2068ca66c96d063be04b176c7dfe8c817
+================================================================================
